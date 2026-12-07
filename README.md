@@ -55,7 +55,6 @@ cd web
 python3 -m http.server 8000
 # open http://127.0.0.1:8000
 ```
-Locally the leaderboard falls back to your browser's storage. The shared global top 3 works once the game is deployed on Netlify.
 
 **Python version**
 ```bash
@@ -64,12 +63,6 @@ python3 -m venv .venv
 .venv/bin/python finalguitest.py
 ```
 Music in the Python version uses macOS `afplay`.
-
-## Deploy to Netlify
-
-1. Push this repo to GitHub.
-2. In Netlify, choose **Add new site → Import from Git** and pick the repo.
-3. Deploy. `netlify.toml` already sets the publish folder (`web`) and the functions folder.
 
 ## Credits
 
