@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ESCAPE HOPE</title>
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+  <main>
+    <section id="start" class="screen">
+      <p class="small">WELCOME TO</p>
+      <h1>ESCAPE HOPE</h1>
+      <h2>INSTRUCTIONS</h2>
+      <p>This game will prove whether you'd be a faithful Knight or not.<br>
+        Try to escape within the limited time and avoid all the temptations<br>
+        Hope College offers to return to your one and only home that is<br>
+        Calvin University. In fact, our President Boer will be there to help you.</p>
+      <label>Your name: <input id="name" maxlength="12" placeholder="Knight" autocomplete="off"></label>
+      <button id="play">I'm READY to fight as a Knight</button>
+      <h3>Reminders</h3>
+      <p>1) Temptations = obstacles<br>
+         2) Keys: W A S D (or arrow keys)<br>
+         3) You're sent back to Hope if touched by an obstacle<br>
+         4) You get 1 second of protection (blinking) after a hit<br>
+         5) After level 5, stone triangles will chase you!<br>
+         6) PAY ATTENTION TO THE TIMER</p>
+      <div class="board"><h3>🏆 Top 3 of all time</h3><ol class="top3"></ol></div>
+    </section>
+
+    <section id="game" class="screen hidden">
+      <div class="hud">
+        <span>Time: <b id="time">60</b></span>
+        <span>Level: <b id="level">0</b></span>
+        <span>Score: <b id="score">0</b></span>
+        <button id="mute" title="Toggle music">🔊</button>
+      </div>
+      <canvas id="canvas" width="500" height="500"></canvas>
+      <div class="pad">
+        <button data-k="w">▲</button>
+        <div><button data-k="a">◀</button><button data-k="s">▼</button><button data-k="d">▶</button></div>
+      </div>
+    </section>
+
+    <section id="over" class="screen hidden">
+      <h1>Game Over!</h1>
+      <p id="result"></p>
+      <div class="board"><h3>🏆 Top 3 of all time</h3><ol class="top3"></ol></div>
+      <button id="again">Play again</button>
+      <button id="quit" class="secondary">Back to start</button>
+    </section>
+  </main>
+  <script src="game.js?v=3"></script>
+</body>
+</html>
